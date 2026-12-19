@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>像素飞鸟 · Flappy Bird</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="title-group">
+        <h1 class="title">像素飞鸟</h1>
+        <span class="subtitle">Flappy Bird</span>
+      </div>
+
+      <div class="controls-bar" role="toolbar" aria-label="游戏控制栏">
+        <div class="difficulty-group" role="group" aria-label="难度选择">
+          <button type="button" class="pill-btn" data-difficulty="easy">简单</button>
+          <button type="button" class="pill-btn is-active" data-difficulty="classic">经典</button>
+          <button type="button" class="pill-btn" data-difficulty="hard">困难</button>
+        </div>
+
+        <div class="action-group">
+          <button type="button" id="themeBtn" class="icon-btn" aria-label="切换白天或夜晚主题">夜晚</button>
+          <button type="button" id="soundBtn" class="icon-btn" aria-label="切换音效开关">音效开</button>
+          <button type="button" id="pauseBtn" class="icon-btn" aria-label="暂停或继续游戏">暂停</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="score-strip" aria-live="polite">
+      <div class="score-card">
+        <span class="score-label">当前得分</span>
+        <span id="scoreValue" class="score-num">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">最高纪录</span>
+        <span id="bestValue" class="score-num">0</span>
+      </div>
+    </section>
+
+    <section class="stage">
+      <canvas id="gameCanvas" tabindex="0" aria-label="Flappy Bird 游戏画布"></canvas>
+    </section>
+
+    <footer class="hint">
+      点击画布 / 空格 / ↑ / W 振翅 · P 暂停 · R 重开 · M 静音
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
